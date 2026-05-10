@@ -38,3 +38,7 @@ Thumbs.db
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+.env
+__pycache__/
+*.pyc
